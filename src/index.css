@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 204 100% 97%;
+  --foreground: 244 42% 16%;
+  --card: 0 0% 100%;
+  --card-foreground: 244 42% 16%;
+  --primary: 192 76% 46%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 34 100% 77%;
+  --secondary-foreground: 244 42% 16%;
+  --muted: 202 75% 92%;
+  --muted-foreground: 238 22% 36%;
+  --accent: 18 100% 66%;
+  --accent-foreground: 0 0% 100%;
+  --border: 212 55% 84%;
+  --input: 212 55% 84%;
+  --ring: 192 76% 46%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(255, 246, 204, 0.92), transparent 34%),
+    radial-gradient(circle at top right, rgba(100, 209, 236, 0.25), transparent 30%),
+    linear-gradient(180deg, #dbf8ff 0%, #c6eff8 42%, #fef7d7 100%);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: hsl(var(--foreground));
+  font-family: "Avenir Next", "Trebuchet MS", sans-serif;
+  background-image:
+    radial-gradient(circle at 16% 20%, rgba(255, 255, 255, 0.55) 0, rgba(255, 255, 255, 0) 18%),
+    radial-gradient(circle at 82% 16%, rgba(255, 193, 118, 0.38) 0, rgba(255, 193, 118, 0) 22%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.08));
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(255, 151, 82, 0.3);
+}
