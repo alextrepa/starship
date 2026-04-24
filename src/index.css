@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Exo+2:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 232 30% 8%;
+  --foreground: 180 20% 90%;
+  --card: 232 28% 12%;
+  --card-foreground: 180 20% 90%;
+  --primary: 174 85% 50%;
+  --primary-foreground: 232 30% 8%;
+  --secondary: 280 70% 60%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 232 20% 18%;
+  --muted-foreground: 210 15% 55%;
+  --accent: 36 100% 60%;
+  --accent-foreground: 232 30% 8%;
+  --border: 232 25% 22%;
+  --input: 232 25% 18%;
+  --ring: 174 85% 50%;
+  --neon-cyan: #00e5cc;
+  --neon-purple: #b44dff;
+  --neon-orange: #ff9634;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: #0c0e1a;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: hsl(var(--foreground));
+  font-family: 'Exo 2', 'Avenir Next', sans-serif;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(0, 229, 204, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 40% at 80% 20%, rgba(180, 77, 255, 0.06) 0%, transparent 50%),
+    radial-gradient(ellipse 50% 50% at 20% 80%, rgba(255, 150, 52, 0.05) 0%, transparent 50%),
+    linear-gradient(180deg, #0c0e1a 0%, #111328 50%, #0c0e1a 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(0, 229, 204, 0.3);
+  color: #fff;
+}
+
+/* Jetsons-style starfield */
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+/* Neon glow utilities */
+.glow-cyan {
+  text-shadow: 0 0 10px rgba(0, 229, 204, 0.5), 0 0 40px rgba(0, 229, 204, 0.2);
+}
+
+.glow-purple {
+  text-shadow: 0 0 10px rgba(180, 77, 255, 0.5), 0 0 40px rgba(180, 77, 255, 0.2);
+}
+
+.glow-orange {
+  text-shadow: 0 0 10px rgba(255, 150, 52, 0.5), 0 0 40px rgba(255, 150, 52, 0.2);
+}
+
+/* Atomic-age divider */
+.jetson-divider {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--neon-cyan), var(--neon-purple), transparent);
+  opacity: 0.4;
+}
+
+/* Smooth scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(232, 28%, 12%);
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(232, 25%, 28%);
+  border-radius: 3px;
+}
