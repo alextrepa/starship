@@ -59,6 +59,7 @@ export function ReservationForm({ draft, onChange, onSubmit, canSubmit }: Reserv
             type="date"
             value={draft.departureDate}
             onChange={(event) => onChange('departureDate', event.target.value)}
+            onInput={(event) => onChange('departureDate', event.currentTarget.value)}
           />
         </div>
       </div>
